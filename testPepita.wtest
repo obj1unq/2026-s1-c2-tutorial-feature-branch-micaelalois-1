@@ -7,3 +7,14 @@ describe "group of tests for pepita" {
   }
 
 }
+
+//Requerimiento: traducir al castellano el código disponible en los archivos pepita.wlk y testPepita.wtest//
+
+describe "grupo de pruebas para pepita" {
+
+prueba "pepita tiene energía inicial" {
+assert.equals(100, pepita.energy())
+
+}
+
+}
